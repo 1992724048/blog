@@ -5,7 +5,7 @@ date: 2026-09-19 06:10:09
 
 ## 联系我
 
-本人讨厌以下特质人群： “二极管”、“串子”、“嘉豪”、“时尚单品抑郁症”、“缺爱逼”、“小学生”、“AI迷信者”、“懂哥”、“键政”、“XXX宗教”、“宏大叙事”、“官腔”、“说大话”、“信竞生”、“低认知”、“伪人”、“扣字”、“XXX崇拜者”、“魔怔人”、“阴阳人”；
+Ciallo～(∠・ω< )⌒★
 
 - **QQ**: 1992724048
 - **交流群**: 112986834 (QQ) [传送门](https://qm.qq.com/q/9qFNcFreBW)
@@ -22,26 +22,24 @@ date: 2026-09-19 06:10:09
 - **C/C++/C#/Flutter 应用开发**
 - **Web 前后端开发**
 - **HPC**
-- **二进制安全**
-- **~~?? 造轮子  ??~~**
 
 ## 常用语言
 
 - **C/C++**: 最好用
 - **DPC++**: 与C/C++/Fortran组合, CPU-GPU异构流水线
 - **Flutter/Dart**: 主要用来给C++编写GUI程序, 还有小工具, 开发GUI最方便，也用来写网页
-- **C#**: 语法糖最丰富的一集, 用来写WebAPI服务、ASP.NET程序, 还有小工具~~?? , 别用C++写Web后端，除非你是受虐狂 ??~~
+- **C#**: 语法糖最丰富的一集, 用来写WebAPI服务、ASP.NET程序, 还有小工具
 - **Fortran**: 配合C/C++实现高性能计算
 - **ISPC**: 配合C/C++实现高性能计算
-- **Java**: 除了给Minecraft写Mod外根本不用~~?? , 没C#写着方便 ??~~
 
 ### 不常用
 
+- **Java**: 除了给Minecraft写Mod外根本不用~~?? , 没C#写着方便 ??~~
 - **Python**: 写写脚本, 还有小工具
 - **HTML/CSS/JavaScript**: 以前用, 现在被flutter web替代大部分工作
 - **ASM**: 写shellcode、代码混淆才用~~?? , 至于性能优化大概率没编译器生成的好, 为什么不试试LLVM JIT/Codegen或者Asmjit？ ??~~
 
-## 部分工具
+## 常用工具
 
 <div class="tools-grid">
   <div class="tools-group">
@@ -68,8 +66,6 @@ date: 2026-09-19 06:10:09
       <li>Intel oneAPI DPC++/C++ Compiler</li>
       <li>Intel Fortran Compiler</li>
       <li>Intel Implicit SPMD Program Compiler</li>
-      <li>CMake</li>
-      <li>Git</li>
     </ul>
   </div>
 </div>
