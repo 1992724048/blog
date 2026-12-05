@@ -32,13 +32,6 @@ Ciallo～(∠・ω< )⌒★
 - **Fortran**: 配合C/C++实现高性能计算
 - **ISPC**: 配合C/C++实现高性能计算
 
-### 不常用
-
-- **Java**: 除了给Minecraft写Mod外根本不用~~?? , 没C#写着方便 ??~~
-- **Python**: 写写脚本, 还有小工具
-- **HTML/CSS/JavaScript**: 以前用, 现在被flutter web替代大部分工作
-- **ASM**: 写shellcode、代码混淆才用~~?? , 至于性能优化大概率没编译器生成的好, 为什么不试试LLVM JIT/Codegen或者Asmjit？ ??~~
-
 ## 常用工具
 
 <div class="tools-grid">
