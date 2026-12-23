@@ -43,7 +43,6 @@ Ciallo～(∠・ω< )⌒★
       <li>ReSharper</li>
       <li>Rider</li>
       <li>Visual Studio Code</li>
-      <li>IntelliJ IDEA</li>
     </ul>
   </div>
   <div class="tools-group">
