@@ -4,58 +4,79 @@
   "entries": {
     "bilibili:BV18V4w6xEhW": {
       "platform": "bilibili",
-      "fetchedAt": "2026-12-05T02:44:19.553Z",
+      "fetchedAt": "2026-12-23T02:12:47.618Z",
       "ok": false,
       "reason": "VIEW_UNAVAILABLE"
     },
     "bilibili:BV1PVxv6rEsL": {
       "platform": "bilibili",
-      "fetchedAt": "2026-12-05T02:44:19.552Z",
+      "fetchedAt": "2026-12-23T02:12:47.616Z",
       "ok": false,
       "reason": "VIEW_UNAVAILABLE"
     },
     "bilibili:BV1ku376JE2h": {
       "platform": "bilibili",
-      "fetchedAt": "2026-12-05T02:44:20.575Z",
+      "fetchedAt": "2026-12-23T02:12:48.338Z",
       "ok": false,
       "reason": "VIEW_UNAVAILABLE"
     },
     "bilibili:BV1mFam68ER8": {
       "platform": "bilibili",
-      "fetchedAt": "2026-12-05T02:44:20.084Z",
+      "fetchedAt": "2026-12-23T02:12:48.053Z",
       "ok": false,
       "reason": "VIEW_UNAVAILABLE"
     },
     "bilibili:BV1vQM16yE2T": {
       "platform": "bilibili",
-      "fetchedAt": "2026-12-05T02:44:20.360Z",
+      "fetchedAt": "2026-12-23T02:12:48.282Z",
       "ok": false,
       "reason": "VIEW_UNAVAILABLE"
     },
+    "github:1992724048/jetbrainslicenseserver": {
+      "platform": "github",
+      "fetchedAt": "2026-12-23T02:12:48.567Z",
+      "ok": true,
+      "data": {
+        "name": "1992724048/JetBrainsLicenseServer",
+        "webUrl": "https://github.com/1992724048/JetBrainsLicenseServer",
+        "description": "",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "commits": 41,
+        "createdAt": "2026-12",
+        "language": "C#",
+        "ownerAvatar": "https://avatars.githubusercontent.com/u/203243162?v=4",
+        "topics": [],
+        "license": "",
+        "pushedAt": "2026-12-23T01:48:57Z",
+        "starsLabel": "0"
+      }
+    },
     "github:1992724048/jetbrainsshellpatch": {
       "platform": "github",
-      "fetchedAt": "2026-12-05T02:44:20.656Z",
+      "fetchedAt": "2026-12-23T02:12:48.525Z",
       "ok": true,
       "data": {
         "name": "1992724048/JetBrainsShellPatch",
         "webUrl": "https://github.com/1992724048/JetBrainsShellPatch",
         "description": "ReSharper 破解补丁",
-        "stars": 2,
+        "stars": 4,
         "forks": 0,
         "watchers": 0,
-        "commits": 10,
+        "commits": 13,
         "createdAt": "2026-10",
         "language": "C#",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/203243162?v=4",
         "topics": [],
         "license": "",
-        "pushedAt": "2026-11-11T18:40:20Z",
-        "starsLabel": "2"
+        "pushedAt": "2026-12-23T01:52:54Z",
+        "starsLabel": "4"
       }
     },
     "github:1992724048/stdpp-xorstr": {
       "platform": "github",
-      "fetchedAt": "2026-12-05T02:44:20.789Z",
+      "fetchedAt": "2026-12-23T02:12:48.572Z",
       "ok": true,
       "data": {
         "name": "1992724048/stdpp-xorstr",
@@ -76,7 +97,7 @@
     },
     "github:1992724048/sycl-igpu-benchmark": {
       "platform": "github",
-      "fetchedAt": "2026-12-05T02:44:19.532Z",
+      "fetchedAt": "2026-12-23T02:12:47.592Z",
       "ok": true,
       "data": {
         "name": "1992724048/sycl-igpu-benchmark",
@@ -97,16 +118,16 @@
     },
     "github:abing1111/bilidesk": {
       "platform": "github",
-      "fetchedAt": "2026-12-05T02:44:20.076Z",
+      "fetchedAt": "2026-12-23T02:12:48.050Z",
       "ok": true,
       "data": {
         "name": "ABING1111/BiliDesk",
         "webUrl": "https://github.com/ABING1111/BiliDesk",
         "description": "哔哩哔哩第三方桌面客户端 · Windows / WPF / .NET 10 ",
-        "stars": 821,
-        "forks": 25,
+        "stars": 862,
+        "forks": 27,
         "watchers": 0,
-        "commits": 485,
+        "commits": 657,
         "createdAt": "2026-10",
         "language": "C#",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/164507264?v=4",
@@ -116,19 +137,19 @@
           "wpf"
         ],
         "license": "GPL-3.0",
-        "pushedAt": "2026-12-05T00:30:09Z",
-        "starsLabel": "821"
+        "pushedAt": "2026-12-20T09:53:01Z",
+        "starsLabel": "862"
       }
     },
     "github:duyuanfu/evan-ocr": {
       "platform": "github",
-      "fetchedAt": "2026-12-05T02:44:20.298Z",
+      "fetchedAt": "2026-12-23T02:12:48.259Z",
       "ok": true,
       "data": {
         "name": "duyuanfu/evan-ocr",
         "webUrl": "https://github.com/duyuanfu/evan-ocr",
         "description": "C++ 写了一款比 Snipaste/PixPin 更爽的免费截贴图 OCR 神器",
-        "stars": 163,
+        "stars": 189,
         "forks": 11,
         "watchers": 0,
         "commits": 48,
@@ -138,21 +159,21 @@
         "topics": [],
         "license": "MIT",
         "pushedAt": "2026-11-04T07:47:54Z",
-        "starsLabel": "163"
+        "starsLabel": "189"
       }
     },
     "github:lbeilc/pane": {
       "platform": "github",
-      "fetchedAt": "2026-12-05T02:44:19.554Z",
+      "fetchedAt": "2026-12-23T02:12:47.619Z",
       "ok": true,
       "data": {
         "name": "LBEILC/Pane",
         "webUrl": "https://github.com/LBEILC/Pane",
         "description": "Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI",
-        "stars": 204,
-        "forks": 10,
+        "stars": 291,
+        "forks": 19,
         "watchers": 0,
-        "commits": 60,
+        "commits": 65,
         "createdAt": "2026-10",
         "language": "C#",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/74463574?v=4",
@@ -164,57 +185,15 @@
           "winui3"
         ],
         "license": "GPL-3.0",
-        "pushedAt": "2026-12-02T23:51:09Z",
-        "starsLabel": "204"
-      }
-    },
-    "github:opklnm004/jetbrains-license-server": {
-      "platform": "github",
-      "fetchedAt": "2026-12-05T02:44:20.779Z",
-      "ok": true,
-      "data": {
-        "name": "opklnm004/jetbrains-license-server",
-        "webUrl": "https://github.com/opklnm004/jetbrains-license-server",
-        "description": "一个功能强大的 JetBrains 产品许可证服务器帮助工具，基于 Spring Boot 开发，提供许可证生成、验证和服务器模拟功能。 核心功能 - 🎯 许可证生成 ：支持生成 JetBrains 全系列产品的许可证 - 🖥️ 服务器模拟 ：完全兼容 JetBrains 官方许可证服务器 API 协议 - 📦 产品管理 ：内置完整的 JetBrains 产品和插件信息数据库 - 🔒 安全保障 ：使用 RSA 签名保证数据安全 - 📱 ja-netfilter 集成 ：内置代理工具下载和自动配置 - 🎨 可视化界面 ：提供友好的 Web 管理界面",
-        "stars": 79,
-        "forks": 60,
-        "watchers": 1,
-        "commits": 1,
-        "createdAt": "2026-05",
-        "language": "",
-        "ownerAvatar": "https://avatars.githubusercontent.com/u/140141852?v=4",
-        "topics": [],
-        "license": "EPL-2.0",
-        "pushedAt": "2026-04-03T16:24:12Z",
-        "starsLabel": "79"
+        "pushedAt": "2026-12-21T08:22:04Z",
+        "starsLabel": "291"
       }
     },
     "github:shaun-chen2/glassmc": {
       "platform": "github",
-      "fetchedAt": "2026-12-05T02:44:20.216Z",
-      "ok": true,
-      "data": {
-        "name": "shaun-chen2/GlassMC",
-        "webUrl": "https://github.com/shaun-chen2/GlassMC",
-        "description": "液态玻璃 Minecraft 启动器 · 跨平台（macOS / Windows / Linux）· 一键装版本、加载器与模组，支持离线 / 微软正版 / 皮肤站登录，内置 Modrinth、整合包与陶瓦联机",
-        "stars": 1,
-        "forks": 0,
-        "watchers": 0,
-        "commits": 105,
-        "createdAt": "2026-11",
-        "language": "Rust",
-        "ownerAvatar": "https://avatars.githubusercontent.com/u/231208261?v=4",
-        "topics": [
-          "fabric",
-          "glassmorphism",
-          "gplv3",
-          "launcher",
-          "linux"
-        ],
-        "license": "GPL-3.0",
-        "pushedAt": "2026-12-04T11:19:19Z",
-        "starsLabel": "1"
-      }
+      "fetchedAt": "2026-12-23T02:12:48.180Z",
+      "ok": false,
+      "reason": "REPO_UNAVAILABLE"
     }
   }
 }
