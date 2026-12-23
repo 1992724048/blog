@@ -17,16 +17,13 @@ description: 使用Patch工具与Docker对JetBrains全家桶和ReSharper进行�
 
 ### 许可证服务器
 
-<https://github.com/opklnm004/jetbrains-license-server>
+<https://github.com/1992724048/JetBrainsLicenseServer>
 
 ### 使用方式
 
-1. 将两个仓库下载并解压，第一个仓库还需要单独下载 `Release` 中的 `JetBrainsShellPatch.exe`
-2. 将第一个仓库中下载的 `product.json` 放入第二个仓库的 `src\main\resources\external\data` 目录并替换里面的文件
-3. 安装Docker，在第二个仓库目录中使用 `docker-compose up -d` 启动容器（可能需要科学上网）
-4. 打开默认网址 `http://localhost:10768/#home`(端口号按实际端口填写) 后输入自己想要的名称（建议两个都填一样）
-5. 管理员运行 `JetBrainsShellPatch.exe` 等待工具完成补丁操作直至出现 `Summary` 输出且 `FAILED` 无计数
-6. 将第一个仓库中的 `append_vmoptions.py` 放入第二个仓库目录， 并以管理员权限运行终端，使用python执行 `append_vmoptions.py` 脚本
+1. 两个仓库中的 `Release` 为相同内容，下载其中一个解压到本地
+2. 管理员运行终端，导航到解压目录后运行 `.\install server.bat` 后再管理员运行 `.\crack ide.bat` 文件 (需要安装python环境)
+3. 打开默认网址 `http://localhost:10768/`(端口号按实际端口填写) 后输入自己想要的名称（建议两个都填一样）
 
 ## 激活方式
 
