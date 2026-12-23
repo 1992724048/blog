@@ -12,25 +12,24 @@ Ciallo～(∠・ω< )⌒★
 - **steam**: 1235021046
 - **github**: [传送门](https://www.github.com/1992724048)
 - **bilibili**: [传送门](https://space.bilibili.com/319091647)
-- **X(twitter)**: [传送门](https://x.com/issuimo)
-- **discord**: [传送门](https://ptb.discord.com/users/1012622104111362108)
-- **Telegram**: [传送门](https://t.me/ISSUIMO)
+- **X(twitter)**: [传送门](https://x.com/issuimo) (一个月看一次消息)
+- **discord**: [传送门](https://ptb.discord.com/users/1012622104111362108) (一个月看一次消息)
+- **Telegram**: [传送门](https://t.me/ISSUIMO) (一个月看一次消息)
 
 ## 主要关注领域
 
 - **Windows 桌面应用开发**
-- **C/C++/C#/Flutter 应用开发**
 - **Web 前后端开发**
 - **HPC**
 
 ## 常用语言
 
-- **C/C++**: 最好用
-- **DPC++**: 与C/C++/Fortran组合, CPU-GPU异构流水线
-- **Flutter/Dart**: 主要用来给C++编写GUI程序, 还有小工具, 开发GUI最方便，也用来写网页
-- **C#**: 语法糖最丰富的一集, 用来写WebAPI服务、ASP.NET程序, 还有小工具
-- **Fortran**: 配合C/C++实现高性能计算
-- **ISPC**: 配合C/C++实现高性能计算
+- **C/C++**: 并没有那么糟糕和骇人
+- **DPC++**: 本质C++多个SYCL库, 用来开发CPU-GPU异构流水线应用
+- **Flutter/Dart**: 用来给C++编写GUI程序, 还有小工具, 也用来写网页(WASM)
+- **C#**: 语法糖很丰富, 用来写WebAPI服务、ASP.NET程序, 还有小工具
+- **Fortran**: 高性能计算所需
+- **ISPC**: 高性能计算所需
 
 ## 常用工具
 
@@ -39,8 +38,7 @@ Ciallo～(∠・ω< )⌒★
     <h4>IDE / 编辑器</h4>
     <ul>
       <li>Visual Studio 2026</li>
-      <li>dotUltimate</li>
-      <li>ReSharper</li>
+      <li>ReSharper/dotUltimate</li>
       <li>Rider</li>
       <li>Visual Studio Code</li>
     </ul>
